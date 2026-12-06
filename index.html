@@ -2,484 +2,93 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>My Website</title>
-  <!-- PASTE YOUR GOOGLE VERIFICATION META TAG ON THE LINE BELOW -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jebasingh R · Mathematics</title>
+  <meta name="description" content="Jebasingh R, NBHM Post-Doctoral Fellow at IISER Pune. Commutative algebra, projective modules and quadratic forms.">
   <meta name="google-site-verification" content="TtoQHya0xLVOa1hN2xvk05oBiAT4pUBTMlBb2i2tfjA" />
- <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Website Banner</title>
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
-
-    .hero-banner {
-      position: relative;
-      width: 100%;
-      height: 60vh; /* Adjust height as needed (e.g., 500px or 100vh) */
-      min-height: 350px;
-      background-image: linear-gradient(
-          rgba(0, 0, 0, 0.35), 
-          rgba(0, 0, 0, 0.35)
-        ), 
-        url('IMG_5951.jpg'); /* Replace with your actual image file path */
-      background-size: cover;
-      background-position: center center;
-      background-repeat: no-repeat;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      color: #ffffff;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-    }
-
-    .banner-content {
-      max-width: 800px;
-      padding: 20px;
-    }
-
-    .banner-content h1 {
-      font-size: 3rem;
-      margin-bottom: 12px;
-      text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
-    }
-
-    .banner-content p {
-      font-size: 1.25rem;
-      margin-bottom: 24px;
-      text-shadow: 0 1px 6px rgba(0, 0, 0, 0.5);
-    }
-
-    .banner-btn {
-      display: inline-block;
-      padding: 12px 28px;
-      background-color: #ffffff;
-      color: #111111;
-      text-decoration: none;
-      font-weight: 600;
-      border-radius: 6px;
-      transition: background-color 0.2s ease, transform 0.2s ease;
-    }
-
-    .banner-btn:hover {
-      background-color: #f0f0f0;
-      transform: translateY(-2px);
-    }
-
-    @media (max-width: 768px) {
-      .hero-banner {
-        height: 45vh;
-      }
-      .banner-content h1 {
-        font-size: 2rem;
-      }
-      .banner-content p {
-        font-size: 1rem;
-      }
-    }
-  </style>
-  <style>
-    /* --- Your existing CSS (banner, etc.) stays here --- */
-
-    /* --- Add the 3-image gallery CSS here --- */
-    .gallery-section {
-      max-width: 1200px;
-      margin: 60px auto;
-      padding: 0 20px;
-    }
-
-    .gallery-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 24px;
-    }
-
-    .gallery-item {
-      overflow: hidden;
-      border-radius: 8px;
-      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
-    }
-
-    .gallery-item img {
-      width: 100%;
-      height: 280px;
-      object-fit: cover;
-      display: block;
-      transition: transform 0.3s ease;
-    }
-
-    .gallery-item img:hover {
-      transform: scale(1.03);
-    }
-
-    @media (max-width: 768px) {
-      .gallery-grid {
-        grid-template-columns: 1fr;
-        gap: 16px;
-      }
-    }
-  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
-  
 <body>
-
-<header class="hero-banner">
-    <div class="banner-content">
-      <h1></h1>
-      <p></p>
-      <a href="#explore" class="banner-btn"></a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">Jebasingh R</a>
+      <nav aria-label="Main">
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="research.html">Research</a></li>
+          <li><a href="talks.html">Talks</a></li>
+          <li><a href="teaching.html">Teaching</a></li>
+          <li><a href="cv.pdf" target="_blank" rel="noopener noreferrer">CV</a></li>
+        </ul>
+      </nav>
     </div>
   </header>
-<!-- ABOUT / INTRO SECTION -->
-<section class="intro-section">
-  <p>
-    Hi, I'm a National Board of Higher Mathematics (NBHM) funded Post-Doctoral Fellow (since December 2026) at the 
-    <a href="https://www.iiserpune.ac.in/" target="_blank" rel="noopener noreferrer">Indian Institute of Science Education and Research Pune</a> 
-    under the mentorship of Prof. Amit Hogadi. Prior to this, I was an Institute-funded Post-Doctoral Fellow at the 
-    <a href="https://math.iitm.ac.in/" target="_blank" rel="noopener noreferrer">Indian Institute of Technology Madras</a> 
-    (Nov 2025 – Nov 2026) under the mentorship of Dr. Sarang Sane.
-  </p>
 
-  <p>
-    I am currently working on problems related to quadratic forms. Please find my research below.
-  </p>
+  <main class="wrap">
+    <h1>Jebasingh R</h1>
+    <p class="lede">Post-Doctoral Fellow, Mathematics, IISER Pune</p>
 
-  <p>
-    You can view my curriculum vitae <a href="YOUR_CV_LINK.pdf" target="_blank" rel="noopener noreferrer">here</a>.
-  </p>
-</section>
+    <section>
+      <p>
+        I am a National Board of Higher Mathematics (NBHM) funded Post-Doctoral Fellow (since December 2026) at the
+        <a href="https://www.iiserpune.ac.in/" target="_blank" rel="noopener noreferrer">Indian Institute of Science Education and Research Pune</a>,
+        where my mentor is Prof. Amit Hogadi. Before this, I was an Institute-funded Post-Doctoral Fellow at the
+        <a href="https://math.iitm.ac.in/" target="_blank" rel="noopener noreferrer">Indian Institute of Technology Madras</a>
+        (Nov 2025 – Nov 2026) under Dr. Sarang Sane.
+      </p>
+      <p>
+        I currently work on problems related to quadratic forms. See my <a href="research.html">research</a>,
+        <a href="talks.html">talks</a> and <a href="teaching.html">teaching</a> pages, or my
+        <!-- Replace cv.pdf with the path to your CV file in the repository -->
+        <a href="cv.pdf" target="_blank" rel="noopener noreferrer">curriculum vitae</a>.
+      </p>
+    </section>
 
-<style>
-.intro-section {
-  max-width: 850px;
-  margin: 0 auto;
-  padding: 20px;
-  font-family: system-ui, -apple-system, sans-serif;
-  color: #1f2937;
-  line-height: 1.6;
-}
+    <section>
+      <h2>Education and positions</h2>
+      <ul class="timeline">
+        <li><span class="when">Dec 2026 – present</span>
+          <span><strong>NBHM Post-Doctoral Fellow</strong>, <a href="https://www.iiserpune.ac.in/" target="_blank" rel="noopener noreferrer">IISER Pune</a></span></li>
+        <li><span class="when">Nov 2025 – Nov 2026</span>
+          <span><strong>Post-Doctoral Research Fellow</strong>, <a href="https://math.iitm.ac.in/" target="_blank" rel="noopener noreferrer">IIT Madras</a></span></li>
+        <li><span class="when">Sep 2025 – Nov 2025</span>
+          <span><strong>Research Associate</strong>, <a href="https://math.iiserkol.ac.in/" target="_blank" rel="noopener noreferrer">IISER Kolkata</a></span></li>
+        <li><span class="when">Dec 2020 – Sep 2025</span>
+          <span><strong>Graduate Student</strong>, <a href="https://math.iiserkol.ac.in/" target="_blank" rel="noopener noreferrer">IISER Kolkata</a>
+            <span class="sub">Supervisor: Dr. Md. Ali Zinna</span></span></li>
+        <li><span class="when">2017 – 2019</span>
+          <span><strong>Masters in Mathematics</strong>, <a href="https://math.iitm.ac.in/" target="_blank" rel="noopener noreferrer">IIT Madras</a></span></li>
+        <li><span class="when">2014 – 2017</span>
+          <span><strong>Bachelors in Mathematics</strong>, <a href="https://www.amrita.edu/" target="_blank" rel="noopener noreferrer">Amrita University, Coimbatore</a></span></li>
+      </ul>
+    </section>
 
-.intro-section p {
-  margin: 0 0 14px 0;
-}
+    <section>
+      <h2>Awards</h2>
+      <ul class="plain">
+        <li>Council of Scientific and Industrial Research (India) fellowship for graduate studies</li>
+        <li>National Board of Higher Mathematics Post-Doctoral Fellowship</li>
+      </ul>
+    </section>
 
-.intro-section a {
-  color: #8b7355;
-  text-decoration: none;
-}
-
-.intro-section a:hover {
-  text-decoration: underline;
-}
-</style>
-
-
-
-<!-- RESEARCH SECTION -->
-<section class="research-section">
-  <h2>Research</h2>
-
-  <ul class="paper-list">
-    <li>
-      <strong>On a question of Nori: The high-codimension conductor case</strong>
-      — <a href="https://arxiv.org/abs/2609.14084" target="_blank" rel="noopener noreferrer">Under Review, September 2026</a>
-    </li>
-
-    <li>
-      <strong>Invariance of Grothendieck-Witt groups under subintegral extensions and cancellation of quadratic spaces</strong>
-      — <a href="https://doi.org/10.1016/j.jpaa.2026.108450" target="_blank" rel="noopener noreferrer">Journal of Pure and Applied Algebra, Volume 230, 20 November 2026</a>
-    </li>
-
-    <li>
-      <strong>An alternative geometric proof of a theorem of Horrocks</strong> (with Dhruv Sidana)
-      — <a href="https://nyjm.albany.edu/j/2025/31-54.html" target="_blank" rel="noopener noreferrer">New York Journal of Mathematics, Volume 31, 13 October 2025, Pages 1427–1430</a>
-    </li>
-
-    <li>
-      <strong>On splitting problem of projective modules</strong> (with Md. Ali Zinna)
-      — <a href="https://doi.org/10.1080/00927872.2025.2520415" target="_blank" rel="noopener noreferrer">Communications in Algebra, 02 July 2025, Pages 1–18</a>
-    </li>
-
-    <li>
-      <strong>On vanishing of the Euler cycles under subintegral extension</strong> (with Md. Ali Zinna)
-      — <a href="https://doi.org/10.1016/j.jalgebra.2025.02.023" target="_blank" rel="noopener noreferrer">Journal of Algebra, Volume 672, 15 June 2025, Pages 177–207</a>
-    </li>
-
-    <li>
-      <strong>Efficient generation of ideals and an analogue of a result of Mohan Kumar</strong> (with Md. Ali Zinna)
-      — <a href="https://doi.org/10.1016/j.jalgebra.2024.01.040" target="_blank" rel="noopener noreferrer">Journal of Algebra, Volume 647, 1 June 2024, Pages 567–583</a>
-    </li>
-  </ul>
-</section>
-
-<style>
-.research-section {
-  max-width: 850px;
-  margin: 0 auto;
-  padding: 20px;
-  font-family: system-ui, -apple-system, sans-serif;
-  color: #1f2937;
-  line-height: 1.6;
-}
-
-.research-section h2 {
-  font-size: 1.75rem;
-  font-weight: 500;
-  color: #8b7355;
-  border-bottom: 1px solid #ddd6c8;
-  padding-bottom: 6px;
-  margin-bottom: 18px;
-}
-
-.paper-list {
-  padding-left: 20px;
-  margin: 0;
-}
-
-.paper-list li {
-  margin-bottom: 14px;
-}
-
-.paper-list strong {
-  font-weight: 500;
-}
-
-.paper-list a {
-  color: #8b7355;
-  text-decoration: none;
-}
-
-.paper-list a:hover {
-  text-decoration: underline;
-}
-</style>
-
-<!-- CONFERENCES SECTION -->
-<section class="conference-section">
-  <h2>Conferences and Workshops Attended</h2>
-
-  <ul class="conference-list">
-    <li>
-     Algebra and Geometry 2026 (A conference in honour of Dale Cutkosky and Hema Srinivasan), CMI Chennai, 20 to 22 December 2026, Chennai, Tamil Nadu (Upcoming)
-    </li>
-    <li>
-      Workshop on affine algebraic geometry, ISI Kolkata, 16 to 21 November 2026, Kolkata, West Bengal 
-    </li>
-
-    <li>
-      Recent trends in commutative algebra, IIT Kharagpur, 25 September to 26 September 2026, Kharagpur, West Bengal
-    </li>
-
-    <li>
-      Lens Mini-School on Homotopy theory, derived categories, and quadratic forms, June 29 to July 3, 2026, Lens, France
-    </li>
-
-    <li>
-      National Workshop on Commutative Algebra and Algebraic K-Theory, Invited speaker, March 2026, CUSAT, Cochin
-    </li>
-
-    <li>
-      Topics related to projective modules, July 2025, IMSc Chennai
-    </li>
-
-    <li>
-      Park City Mathematics Institute 2024 on <em>Motivic Homotopy Theory</em>, Park City, Utah
-    </li>
-
-    <li>
-      Inter IISER-NISER Mathematics Meet 2024, IISER Thiruvananthapuram
-    </li>
-
-    <li>
-      Advanced Instructional School on <em>Hochschild Homology</em>, IISER Kolkata, 2023
-    </li>
-
-    <li>
-      Advanced Instructional School on <em>Hilbert Functions and Local Cohomology</em>, IIT Bombay, 2023
-    </li>
-
-    <li>
-      Advanced Instructional School on <em>Intersection Theory</em>, IIT Bombay, 2022
-    </li>
-  </ul>
-</section>
-
-<style>
-.conference-section {
-  max-width: 850px;
-  margin: 0 auto;
-  padding: 20px;
-  font-family: system-ui, -apple-system, sans-serif;
-  color: #1f2937;
-  line-height: 1.6;
-}
-
-.conference-section h2 {
-  font-size: 1.75rem;
-  font-weight: 500;
-  color: #8b7355;
-  border-bottom: 1px solid #ddd6c8;
-  padding-bottom: 6px;
-  margin-bottom: 18px;
-}
-
-.conference-list {
-  padding-left: 20px;
-  margin: 0;
-}
-
-.conference-list li {
-  margin-bottom: 12px;
-}
-
-.conference-list em {
-  color: #8b7355;
-  font-style: italic;
-}
-</style>
-
-<!-- AWARDS SECTION -->
-<section class="awards-section">
-  <h2>Awards</h2>
-
-  <ul class="awards-list">
-    <li>
-      Council of Scientific and Industrial Research, India fellowship for pursuing graduate studies
-    </li>
-
-    <li>
-      National Board of Higher Mathematics Post-Doctoral fellowship 
-    </li>
-  </ul>
-</section>
-
-<style>
-.awards-section {
-  max-width: 850px;
-  margin: 0 auto;
-  padding: 20px;
-  font-family: system-ui, -apple-system, sans-serif;
-  color: #1f2937;
-  line-height: 1.6;
-}
-
-.awards-section h2 {
-  font-size: 1.75rem;
-  font-weight: 500;
-  color: #8b7355;
-  border-bottom: 1px solid #ddd6c8;
-  padding-bottom: 6px;
-  margin-bottom: 18px;
-}
-
-.awards-list {
-  padding-left: 20px;
-  margin: 0;
-}
-
-.awards-list li {
-  margin-bottom: 12px;
-}
-</style>
-
-<!-- EDUCATION SECTION -->
-<section class="education-section">
-  <h2>Education</h2>
-
-  <ul class="education-list">
-    <li>
-      <strong>Post-Doctoral Research Fellow</strong> (Nov 2025 – Nov 2026) —
-      <a href="https://math.iitm.ac.in/" target="_blank" rel="noopener noreferrer">Indian Institute of Technology Madras</a>
-    </li>
-
-    <li>
-      <strong>Research Associate</strong> (Sep 2025 – Nov 2025) —
-      <a href="https://math.iiserkol.ac.in/" target="_blank" rel="noopener noreferrer">Indian Institute of Science Education and Research Kolkata</a>
-    </li>
-
-    <li>
-      <strong>Graduate Student</strong> (Dec 2020 – Sep 2025) —
-      <a href="https://math.iiserkol.ac.in/" target="_blank" rel="noopener noreferrer">Indian Institute of Science Education and Research Kolkata</a><br>
-      <span class="sub">Supervisor: Dr. Md. Ali Zinna</span>
-    </li>
-
-    <li>
-      <strong>Masters in Mathematics</strong> (2017 – 2019) —
-      <a href="https://math.iitm.ac.in/" target="_blank" rel="noopener noreferrer">Indian Institute of Technology Madras</a>
-    </li>
-
-    <li>
-      <strong>Bachelors in Mathematics</strong> (2014 – 2017) —
-      <a href="https://www.amrita.edu/" target="_blank" rel="noopener noreferrer">Amrita University Coimbatore</a>
-    </li>
-  </ul>
-</section>
-
-<style>
-.education-section {
-  max-width: 850px;
-  margin: 0 auto;
-  padding: 20px;
-  font-family: system-ui, -apple-system, sans-serif;
-  color: #1f2937;
-  line-height: 1.6;
-}
-
-.education-section h2 {
-  font-size: 1.75rem;
-  font-weight: 500;
-  color: #8b7355;
-  border-bottom: 1px solid #ddd6c8;
-  padding-bottom: 6px;
-  margin-bottom: 18px;
-}
-
-.education-list {
-  padding-left: 20px;
-  margin: 0;
-}
-
-.education-list li {
-  margin-bottom: 14px;
-}
-
-.education-list strong {
-  font-weight: 500;
-}
-
-.education-list a {
-  color: #8b7355;
-  text-decoration: none;
-}
-
-.education-list a:hover {
-  text-decoration: underline;
-}
-
-.sub {
-  color: #6b7280;
-  font-size: 0.95rem;
-}
-</style>
-  <section class="gallery-section">
-    <div class="gallery-grid">
-      <div class="gallery-item">
-        <img src="isiphoto.png" alt="Description">
+    <section aria-label="Photos">
+      <div class="gallery">
+        <!-- Edit the alt text to describe each photo. Rename "academic tree.jpeg" to academic-tree.jpeg and update the src. -->
+        <img src="isiphoto.png" alt="At ISI" loading="lazy">
+        <img src="academic%20tree.jpeg" alt="Academic tree" loading="lazy">
+        <img src="IMG_5907.jpg" alt="Photo" loading="lazy">
       </div>
-      <div class="gallery-item">
-        <img src="academic tree.jpeg" alt="Description of second image">
-      </div>
-      <div class="gallery-item">
-        <img src="IMG_5907.jpg" alt="Description of third image">
-      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      Department of Mathematics, IISER Pune ·
+      <a href="mailto:jebasinghr3@gmail.com">jebasinghr3@gmail.com</a>
     </div>
-  </section>
-
-  <footer>
-    Department of Mathematics, IISER Pune, jebasinghr3@gmail.com
   </footer>
 </body>
 </html>
