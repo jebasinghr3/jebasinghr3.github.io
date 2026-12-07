@@ -72,6 +72,12 @@ main p { margin: 0 0 14px; max-width: 68ch; }
 
 .gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
 .gallery img { width: 100%; height: 200px; object-fit: cover; display: block; border-radius: 4px; background: var(--rule); }
+.gallery figcaption {
+  margin-top: 8px;
+  font-size: 0.8rem; 
+  color: #555;
+  text-align: center;
+}
 
 .site-footer { border-top: 1px solid var(--rule); color: var(--muted); font-size: 1rem; }
 .site-footer .wrap { padding-top: 18px; padding-bottom: 32px; }
